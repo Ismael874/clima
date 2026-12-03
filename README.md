@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌌 cielo_obs — Observaciones del Cielo (RD)
 
 App Android para registrar, **sin conexión**, fenómenos visibles en el cielo de República Dominicana:
@@ -96,3 +97,6 @@ assets/icon/                  # Ícono fuente
    dart run flutter_launcher_icons
    ```
 4. `flutter build apk --release`.
+=======
+# clima
+>>>>>>> 816ead36f68906404c7cd90bd9bac61ef9abb68d
